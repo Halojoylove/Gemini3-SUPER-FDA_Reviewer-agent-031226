@@ -1,0 +1,5 @@
+{
+  "name": "AI MedDev Review Guidance & Checklist System",
+  "description": "An AI-powered system for medical device review agencies to generate guidance, checklists, flowcharts, risk predictions, and more from uploaded PDF documents.",
+  "requestFramePermissions": []
+}
